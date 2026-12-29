@@ -3,6 +3,10 @@
     {
       "source": "/to/:code",
       "destination": "/index.html"
+    },
+    {
+      "source": "/work/:id(incodex|robot-arm|weldscope|smart-pharmacy)",
+      "destination": "/index.html"
     }
   ]
 }

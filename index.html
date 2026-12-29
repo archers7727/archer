@@ -1,9 +1,8 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>황승현 포트폴리오</title>
-<meta name="description" content="사업개발, 서비스 기획, 시스템 구축, 교육 운영. 황승현이 만든 것과 결과를 모았습니다.">
-<link rel="canonical" href="https://archer-phi.vercel.app/">
+<meta name="description" content="학원 운영 시스템, 로봇팔, 용접 검사 AI, 스마트 약국. 황승현이 만든 것과 과정을 모았습니다.">
 <meta property="og:title" content="황승현 포트폴리오"><meta property="og:type" content="website"><meta property="og:url" content="https://archer-phi.vercel.app/">
-<meta property="og:description" content="사람이 반복하는 일을 돌아가는 시스템으로 바꿉니다."><meta property="og:image" content="https://archer-phi.vercel.app/robot/real.jpg">
+<meta property="og:description" content="학원 운영 시스템, 로봇팔, 용접 검사 AI, 스마트 약국. 만든 것과 과정을 모았습니다."><meta property="og:image" content="https://archer-phi.vercel.app/robot/real.jpg">
 <script>
 /* 방문 통계: 쿠키 없음. 본인 기기는 /?me=1 로 한 번 열면 제외, /?me=0 이면 다시 포함 */
 window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
@@ -11,12 +10,9 @@ window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
 window.va("beforeSend",function(ev){try{if(localStorage.getItem("pf-me"))return null}catch(e){}return ev});
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
-<meta name="claude:search" content="황승현의 한/영 포트폴리오. 사업개발, 서비스 기획, 시스템 구축, 교육 운영 작업과 이력을 한 페이지에 모았다. 4축 로봇팔을 설계해 실물로 기어를 집기까지의 과정을 소리 없는 영상과 사진으로 보여 준다. 흰 바탕에 파란 포인트.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: draft A (index) brightened. Big statement, metric row, screen gallery of built web products, expandable work index, career list. */
 :root{
   --bg:#ffffff;
   --tint:#f2f6ff;
@@ -35,240 +31,201 @@ window.va("beforeSend",function(ev){try{if(localStorage.getItem("pf-me"))return 
   --bg:#111318;--tint:#171c2b;--fg:#eef0f4;--muted:#a1a8b3;--line:#262a33;--accent:#8aa4ff;--accent-ink:#0d1020;--sun:#6b5a1c;--mint:#173328;--frame:#1a1d24;color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#111318;--tint:#171c2b;--fg:#eef0f4;--muted:#a1a8b3;--line:#262a33;--accent:#8aa4ff;--accent-ink:#0d1020;--sun:#6b5a1c;--mint:#173328;--frame:#1a1d24;color-scheme:dark}
-*{box-sizing:border-box}
-html{color-scheme:light}[hidden]{display:none!important}img,video{max-width:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-sans);line-height:1.65}
-a{color:var(--accent)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.in{max-width:1000px;margin:0 auto;padding-inline:20px;padding-block:28px 80px}
-
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:64px}
-.top .name{font-weight:700}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--bg)}
-.lang button{font:500 .8rem var(--f-mono);border:0;background:transparent;color:var(--fg);padding:6px 14px;cursor:pointer}
+*{box-sizing:border-box}html{color-scheme:light}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-sans);line-height:1.65;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+img,video{display:block;max-width:100%}
+.in{max-width:1120px;margin:0 auto;padding:22px 24px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.top .name{font-weight:900;text-decoration:none;font-size:1.05rem}
+.top nav{display:flex;align-items:center;gap:22px;font-size:.95rem}.top nav a{text-decoration:none;color:var(--muted);padding:10px 0}.top nav a:hover{color:var(--fg)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{font:500 .8rem var(--f-mono);border:0;background:transparent;color:var(--fg);padding:9px 14px;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
-
-.tag{font-size:.95rem;color:var(--muted);margin:0 0 18px}
-h1{font-weight:900;font-size:clamp(2.1rem,5.6vw,3.8rem);line-height:1.18;letter-spacing:-.02em;margin:0 0 26px;max-width:15em;text-wrap:balance}
+.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:20px 56px;align-items:end;padding:64px 0 52px}
+h1{font-weight:900;font-size:clamp(2.1rem,4.7vw,3.5rem);line-height:1.2;letter-spacing:-.025em;margin:0;text-wrap:balance}
 h1 .u{background:linear-gradient(transparent 62%,var(--sun) 62%)}
-.lede{font-size:1.06rem;color:var(--muted);max-width:40em;margin:0 0 48px}
-
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:80px}
-.facts div{background:var(--tint);border-radius:14px;padding:16px;min-width:0}
-.facts b{display:block;font-size:1.4rem;font-weight:900;font-variant-numeric:tabular-nums;color:var(--accent)}
-.facts span{font-size:.84rem;color:var(--muted)}
-
-h2{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
-
-/* screens */
-.screens{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-bottom:80px}
-.screen{min-width:0}
-.screen.lead{grid-column:1/-1}
-.browser{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--frame)}
-.browser .chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--bg)}
-.browser .chrome i{width:9px;height:9px;border-radius:50%;background:var(--line);display:block}
-.browser .chrome span{margin-left:8px;font:400 .72rem var(--f-mono);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.shot{aspect-ratio:16/10;max-width:100%;display:grid;place-items:center;background:
-  repeating-linear-gradient(135deg,transparent 0 12px,var(--tint) 12px 13px),var(--frame)}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.ph{text-align:center;padding:16px;color:var(--muted);font-size:.85rem}
-.ph b{display:block;color:var(--fg);font-size:.95rem;margin-bottom:2px}
-.ph code{font:400 .75rem var(--f-mono);background:var(--bg);border:1px dashed var(--line);padding:2px 8px;border-radius:6px;display:inline-block;margin-top:6px}
-.cap{margin-top:10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.cap b{font-size:1rem}
-.cap span{font-size:.85rem;color:var(--muted)}
-
-/* robot arm: design to operation */
-.arm{margin-bottom:80px;word-break:keep-all;overflow-wrap:break-word}
-.arm h3{font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:900;line-height:1.25;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
-.arm>p{color:var(--muted);max-width:42em;margin:0 0 26px}
-.ag{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 18px}
-.ag figure{margin:0;grid-column:span 3;min-width:0}
-.ag .w6{grid-column:1/-1}.ag .w2{grid-column:span 2}
-.ag video,.ag img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:var(--frame)}
-.ag figcaption{margin-top:9px;font-size:.88rem;color:var(--muted)}
-.ag figcaption b{display:block;color:var(--fg);font-size:1rem}
-.ag .side{grid-column:span 3;display:grid;gap:22px;align-content:start}
-
-/* index */
-.tw{overflow-x:auto;margin-bottom:80px}
-table{width:100%;border-collapse:collapse}
-td,th{text-align:left;padding:14px 10px 14px 0;border-top:1px solid var(--line);vertical-align:top;font-weight:400}
-th{font-size:.75rem;color:var(--muted);font-weight:500;letter-spacing:.06em}
-tr.row{cursor:pointer}
-tr.row:hover td,tr.row[aria-expanded="true"] td{background:var(--tint)}
-td.y{font-family:var(--f-mono);font-size:.82rem;color:var(--muted);white-space:nowrap;width:100px;padding-left:8px}
-td.t{font-weight:700;font-size:1.02rem}
-td.t .pl{color:var(--accent);font-weight:500;margin-left:6px}
-td.f{font-size:.82rem;color:var(--muted);width:140px}
-td.m{font-size:.85rem;width:200px;font-variant-numeric:tabular-nums}
-tr.detail td{border-top:0;padding-top:2px;padding-bottom:18px;background:var(--tint)}
-tr.detail .d{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:none}
-tr.detail h4{margin:0 0 4px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
-tr.detail p{margin:0;font-size:.92rem;color:var(--fg)}
-tr.detail .meta{margin-top:10px;font-size:.8rem;color:var(--muted)}
-
-.cv{display:grid;grid-template-columns:100px 1fr;gap:8px 12px;margin-bottom:80px}
-.cv .y{font-family:var(--f-mono);font-size:.82rem;color:var(--muted)}
-.end{background:var(--accent);color:var(--accent-ink);border-radius:18px;padding:28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-.end h3{margin:0;font-size:1.4rem;font-weight:900}
-.end p{margin:4px 0 0;opacity:.9}
-.end .cs{display:grid;gap:8px;min-width:0}
-.end .c{display:flex;align-items:center;gap:10px;border:1px solid currentColor;border-radius:10px;padding:6px 6px 6px 14px;font-family:var(--f-mono);font-size:.9rem;min-width:0}
-.end .c a{color:inherit;text-decoration:none;user-select:all;overflow-wrap:anywhere}
-.end .cp{margin-left:auto;font:500 .75rem var(--f-sans);border:0;border-radius:7px;background:var(--accent-ink);color:var(--accent);padding:5px 10px;cursor:pointer}
-.note{color:var(--muted);font-size:.78rem;margin-top:18px}
-
-@media (max-width:760px){
-  .facts{grid-template-columns:repeat(2,1fr)}
-  .screens{grid-template-columns:1fr}
-  .ag figure,.ag .side{grid-column:1/-1}.ag .w2{grid-column:span 3}.ag .w2:nth-of-type(4){grid-column:1/-1}
-  td.f,th.f,td.m,th.m{display:none}
-  tr.detail .d{grid-template-columns:1fr}
-}
-</style>
-
-</head><body>
+.hero p{margin:0 0 16px;color:var(--muted);font-size:1.04rem}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:.95rem;border-radius:10px;padding:11px 18px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer;font-family:inherit}
+.btn:hover{border-color:var(--accent);color:var(--accent)}.btn.p{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}.btn.p:hover{filter:brightness(1.08);color:var(--accent-ink)}
+h2{font-size:1.5rem;font-weight:900;letter-spacing:-.01em;margin:0 0 22px}
+/* 대표작 */
+.work{display:grid;gap:64px;margin-bottom:96px}
+.w{display:grid;grid-template-columns:1.62fr 1fr;gap:44px;align-items:center;text-decoration:none;color:inherit}
+.w:nth-child(even){grid-template-columns:1fr 1.62fr}.w:nth-child(even) .m{order:2}
+.m{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--frame)}
+.m>*{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.w:hover .m>*{transform:scale(1.015)}
+.w .k{font-size:.9rem;color:var(--muted)}
+.w h3{font-size:clamp(1.45rem,2.6vw,2rem);font-weight:900;line-height:1.3;letter-spacing:-.015em;margin:8px 0 12px;text-wrap:balance}
+.w p{margin:0 0 16px;color:var(--muted)}
+.go{font-weight:700;color:var(--accent)}.w:hover .go{text-decoration:underline;text-underline-offset:4px}
+/* 사업 성과 */
+.biz{margin-bottom:96px}
+.b{display:grid;grid-template-columns:300px 1fr;gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
+.b:last-child{border-bottom:1px solid var(--line)}
+.b strong{font-size:1.65rem;font-weight:900;color:var(--accent);line-height:1.3;font-variant-numeric:tabular-nums}
+.b h3{margin:0 0 6px;font-size:1.14rem;font-weight:700}.b p{margin:0;color:var(--muted)}.b small{display:block;margin-top:8px;font-size:.86rem;color:var(--muted)}
+/* 이력 */
+.cv{display:grid;grid-template-columns:130px 1fr;gap:12px 20px;margin-bottom:96px}
+.cv span:nth-child(odd){font-family:var(--f-mono);font-size:.88rem;color:var(--muted);padding-top:2px}
+.end{background:var(--accent);color:var(--accent-ink);border-radius:18px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.end h2{margin:0}.end p{margin:4px 0 0}.end .btn{border-color:transparent}
+.end .btns .btn{background:var(--accent-ink);color:var(--accent)}
+/* 상세 */
+.back{display:inline-block;margin:40px 0 18px;color:var(--accent);font-weight:700;text-decoration:none;padding:6px 0}
+.d h1{font-size:clamp(1.9rem,4vw,3rem);max-width:19em}
+.d .lead{font-size:1.1rem;color:var(--muted);max-width:42em;margin:16px 0 26px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 40px;margin:0 0 34px;padding:16px 0;border-block:1px solid var(--line)}
+.meta div{min-width:0}.meta dt{font-size:.82rem;color:var(--muted)}.meta dd{margin:0;font-weight:700;font-size:.97rem}
+.fs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 18px;margin:0 0 56px}
+figure{margin:0;grid-column:span 3;min-width:0}figure.w6{grid-column:1/-1}figure.w2{grid-column:span 2}figure.w4{grid-column:span 4}figure.tall{grid-row:span 2}
+figure>img,figure>video{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:var(--frame)}
+figcaption{margin-top:9px;font-size:.92rem;color:var(--muted)}figcaption b{color:var(--fg)}
+.s{display:grid;grid-template-columns:200px 1fr;gap:8px 40px;margin-bottom:36px}
+.s h2{font-size:1.2rem;margin:0}.s p{margin:0 0 12px;max-width:42em}.s ul{margin:0;padding-left:1.1em;max-width:42em}.s li{margin-bottom:10px}
+.pr+.pr{margin-top:22px}.pr h3{font-size:1.06rem;font-weight:700;margin:0 0 5px;text-wrap:balance}.pr p{margin:0;color:var(--muted)}ol.st{list-style:none;margin:0;padding:0;counter-reset:k}ol.st>li{counter-increment:k;position:relative;padding:0 0 24px 44px;margin:0}ol.st>li:before{content:counter(k);position:absolute;left:0;top:0;width:27px;height:27px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:.88rem;display:grid;place-items:center}ol.st>li:not(:last-child):after{content:"";position:absolute;left:13px;top:33px;bottom:6px;width:1px;background:var(--line)}
+.s .fs{margin:24px 0 0}.s .nt{font-size:.92rem;color:var(--muted);margin-top:4px}
+.d .n{margin:0 0 28px;display:flex;flex-wrap:wrap;gap:14px 40px}.d .n b{display:block;font-size:1.8rem;font-weight:900;color:var(--accent);line-height:1.3}.d .n span{font-size:.9rem;color:var(--muted)}
+.nx{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px;margin-top:64px}
+@media(max-width:800px){.in{padding-inline:18px}.top nav{gap:14px}.top nav .o{display:none}
+.hero{grid-template-columns:1fr;padding:40px 0 36px}.work{gap:52px}.w,.w:nth-child(even){grid-template-columns:1fr;gap:18px}.w:nth-child(even) .m{order:0}
+.b,.s{grid-template-columns:1fr}.cv{grid-template-columns:96px 1fr}figure,figure.w2,figure.w4{grid-column:1/-1}.s figure.w2{max-width:300px}.end{padding:26px}}
+@media(prefers-reduced-motion:reduce){.m>*{transition:none}}
+</style></head><body>
 <div class="in" id="app"></div>
-
 <script>
-/* 스크린샷: 파일을 shots/ 아래에 넣고 src 를 채우면 자리표시가 실제 화면으로 바뀝니다. */
-var SHOTS={
-  incodex:{src:"",file:"shots/incodex.png",url:"incodex.in-coding.com"},
-  kgolf:{src:"",file:"shots/kgolf.png",url:"k-golf intranet"},
-  weld:{src:"",file:"shots/weldscope.png",url:"weldscope / review"},
-  intra:{src:"",file:"shots/intranet-2018.png",url:"incoding plus intranet"},
-  pharm:{src:"",file:"shots/smart-pharmacy.png",url:"smart pharmacy / web"},
-  valet:{src:"",file:"shots/valet-monitor.png",url:"auto valet / monitor"},
-  crpick:{src:"",file:"shots/crpick.png",url:"crpick"}
-};
-var C={
-  name:{ko:"황승현",en:"Seunghyun Hwang"},
-  tagline:{ko:"사업개발 · 서비스 기획 · 시스템 구축 · 교육 운영",en:"Business development · Product planning · Systems · Education ops"},
-  thesis:{ko:["사람이 반복하는 일을 ","돌아가는 시스템","으로 바꿉니다."],en:["I turn the work people repeat into ","systems that run","."]},
-  lede:{ko:"학원 운영, 고객사 업무 시스템, 창업과 영업, AI 검사 소프트웨어, 로봇 시제품까지. 분야는 달라도 현장을 보고, 요구사항으로 정리하고, 끝까지 굴러가게 만드는 일을 해 왔습니다.",en:"Academy operations, client business systems, a startup and its sales, AI inspection software, robot prototypes. Different fields, same job: watch the floor, write the requirements, and keep it running to the end."},
-  facts:[
-    {v:{ko:"월 1,200 → 2,000만원",en:"₩12M → ₩20M/mo"},l:{ko:"코딩 과목 신설 3개월 후 학원 매출",en:"Academy revenue 3 months after launching coding"}},
-    {v:{ko:"12곳 → 4건",en:"12 → 4"},l:{ko:"8개월 고객 상담 대비 수주",en:"Client meetings to contracts, 8 months"}},
-    {v:{ko:"월 30만 → 10만원",en:"₩300k → ₩100k/mo"},l:{ko:"자체 LMS 전환 후 운영비",en:"Ops cost after in-house LMS"}},
-    {v:"0.205 → 0.614",l:{ko:"용접 결함 검출 mAP@50 (단일 클래스·타일)",en:"Weld defect mAP@50 (single class, tiles)"}}
-  ],
-  screens:[
-    {k:"incodex",t:{ko:"InCodex LMS",en:"InCodex LMS"},d:{ko:"숙제·출석·정산·AI 채점·입시 관리",en:"Homework, attendance, billing, AI grading, admissions"},lead:true},
-    {k:"weld",t:{ko:"WeldScope",en:"WeldScope"},d:{ko:"결함 검출 모델 · 판독 UI/UX",en:"Defect detection model · review UI/UX"}},
-    {k:"kgolf",t:{ko:"케이골프 영업 인트라넷",en:"K-Golf sales intranet"},d:{ko:"골프매니저 업무 시스템",en:"Workflow system for golf managers"}},
-    {k:"intra",t:{ko:"학생관리 인트라넷 (2018–22)",en:"Student intranet (2018–22)"},d:{ko:"출석 문자·결제·숙제 채점·학부모 안내서",en:"Attendance SMS, billing, grading, parent reports"}},
-    {k:"crpick",t:{ko:"크픽",en:"Crpick"},d:{ko:"크리에이터 성장 플랫폼",en:"Creator growth platform"}},
-    {k:"pharm",t:{ko:"스마트 약국 주문·관리 화면",en:"Smart pharmacy order & admin"},d:{ko:"환자 주문 · 약사 재고·로봇 상태",en:"Patient orders · stock and robot status"}},
-    {k:"valet",t:{ko:"자동 입·출차 모니터링",en:"Valet parking monitor"},d:{ko:"주차 현황 · 로봇 작업 상태",en:"Lot status · robot jobs"}}
-  ],
-  arm:{
-    h:{ko:"4축 로봇팔을 설계해, 실물로 기어를 집기까지",en:"A 4-axis robot arm, from design to picking up a gear"},
-    p:{ko:"교육용으로 만든 4축 로봇팔입니다. 2026년 11월 22일 설계를 시작해 3D 프린터로 부품을 뽑고 조립했고, 12월 27일 실물이 책상 위 기어를 집어 들었다가 제자리에 내려놓았습니다.",en:"A 4-axis arm built for teaching. Design began on 22 November 2026; parts were 3D printed and assembled, and on 27 December the real arm picked a gear off the desk and set it back down."},
-    media:[
-      {v:"assembly",w:1280,h:720,c:"w6",t:{ko:"설계와 조립 순서",en:"Design and assembly order"},d:{ko:"서보, 베어링, 나사까지 94개 부품을 3D로 맞춰 보고 조립 순서를 먼저 확인했습니다. 8배속.",en:"All 94 parts, down to servos, bearings and screws, fitted in 3D to check the build order first. 8x speed."}},
-      {i:"plates",w:1280,h:720,t:{ko:"3D 프린팅 준비",en:"Ready to print"},d:{ko:"출력 방향과 판 배치를 정해 색별로 나눴습니다.",en:"Parts oriented and grouped by plate and colour."}},
-      {v:"joints",w:1280,h:720,t:{ko:"관절 움직임 확인",en:"Checking the joints"},d:{ko:"어깨, 팔꿈치, 손목, 그리퍼가 움직이는 범위를 화면에서 먼저 봤습니다.",en:"Shoulder, elbow, wrist and gripper travel, reviewed on screen first."}},
-      {i:"photo1",w:960,h:1200,c:"w2",t:{ko:"집기 직전",en:"Lining up"}},
-      {i:"photo2",w:960,h:1200,c:"w2",t:{ko:"조립과 배선",en:"Built and wired"}},
-      {i:"photo3",w:960,h:1200,c:"w2",t:{ko:"자세 시험",en:"Testing poses"}},
-      {v:"real",w:864,h:1080,t:{ko:"실제 운용",en:"Running for real"},d:{ko:"기어를 집어 들어 보인 뒤 같은 자리에 내려놓습니다. 실제 속도.",en:"Picks up the gear, shows it, and puts it back. Real time."}},
-      {v:"panel",w:1280,h:900,t:{ko:"조종판",en:"Control panel"},d:{ko:"관절 신호를 보고, 글로 시키면 물건을 찾아 집는 웹 화면입니다. 영상은 가짜 팔로 돌린 연습 모드이고, 카메라로 보고 집는 기능은 실물 시험 중입니다.",en:"A web panel that shows joint signals and picks an object from a typed command. Shown in practice mode with a simulated arm; camera-guided picking is still being tested on the real one."}}
-    ]
-  },
-  projects:[
-    {y:"2026",f:{ko:"운영·에듀테크",en:"Ops & edtech"},org:{ko:"인코딩플러스",en:"Incoding Plus"},t:{ko:"InCodex LMS와 선생님 운영 체계",en:"InCodex LMS and teacher operating system"},r:{ko:"사업개발 팀장 · 기획 · 개발",en:"BD Team Lead · Planning · Dev"},m:{ko:"운영비 월 30만 → 10만원",en:"₩300k → ₩100k/mo ops cost"},
-     p:{ko:"학원 업무가 기존 시스템과 수기 기록에 흩어져 있었고, 수업 기록이 학생 관리로 이어지지 않았습니다.",en:"Work was split between an old system and manual notes; class records never fed student care."},
-     s:{ko:"숙제·출석·정산·문자·AI 채점을 자체 LMS로 옮기고, 학생기록을 선생님 5명의 작업 서버로 자동 적재했습니다. 주간보고 현황판과 입시 학생 70명 분석을 붙였습니다.",en:"Moved homework, attendance, billing, SMS and AI grading into an in-house LMS; auto-loaded student records to a server for five teachers; added a weekly-report board and analytics for 70 admissions students."},
-     o:{ko:"2026년 8월 운영 이전 완료, 월 운영비 약 30만원 → 10만원.",en:"Cut over Aug 2026; monthly cost about ₩300k → ₩100k."},tags:"LMS · Python · SSH/ACL"},
-    {y:"2026",f:{ko:"로보틱스",en:"Robotics"},org:{ko:"교육용 로봇팔",en:"Teaching robot arm"},t:{ko:"4축 로봇팔 설계·제작·운용",en:"4-axis robot arm: design, build, operation"},r:{ko:"설계 · 조립 · 제어",en:"Design · Assembly · Control"},m:{ko:"설계 5주 만에 실물 집기",en:"First real pick in 5 weeks"},
-     p:{ko:"관절이 어떻게 움직이는지 실물로 보여 주며 가르칠 교육용 로봇팔이 필요했습니다.",en:"We needed a teaching arm that shows, on real hardware, how each joint moves."},
-     s:{ko:"3D로 설계해 출력하고, 서보 5개를 ESP32로 제어했습니다. 움직이지 않는 관절은 모터·배선·신호를 하나씩 바꿔 가며 원인을 찾았습니다.",en:"Designed in 3D, printed, and drove five servos from an ESP32. When a joint would not move, swapped motor, wiring and signal one at a time to find the cause."},
-     o:{ko:"설계 시작 5주 만에 실물이 기어를 집어 들고 내려놓는 데 성공. 지금은 카메라로 보고 집는 기능을 시험하고 있습니다.",en:"Five weeks after design began, the real arm picked up a gear and set it down. Camera-guided picking is now in testing."},tags:"CAD · 3D printing · ESP32 · MicroPython · OpenCV"},
-    {y:"2022–24",f:{ko:"B2B 업무 시스템",en:"B2B systems"},org:{ko:"에프와이디",en:"FYD"},t:{ko:"케이골프 골프매니저 영업 인트라넷",en:"K-Golf sales intranet"},r:{ko:"PM · 영업",en:"PM · Sales"},m:{ko:"구축 + 유지보수 2년",en:"Build + 2-yr support"},
-     p:{ko:"골프 예약 대행사 매니저들의 영업 업무가 시스템 없이 돌아갔습니다.",en:"A golf booking agency ran its managers' sales work without a system."},
-     s:{ko:"고객사의 업무 환경에 최적화한 사이트를 기획하고, 계약·외주 관리·검수·정산을 맡았습니다.",en:"Planned a site tailored to the client's working environment, and ran contract, contractors, sign-off and settlement."},
-     o:{ko:"납품 후 2년간 수정 요청을 받아 우선순위를 정하고 반영했습니다.",en:"Handled change requests for two years after launch."},tags:{ko:"요구 분석 · 외주 관리",en:"Requirements · Vendor mgmt"}},
-    {y:"2026",f:{ko:"AI·검사",en:"AI & inspection"},org:{ko:"(주)하이드로파",en:"Hydropa Inc."},t:{ko:"WeldScope 용접 RT 필름 AI 판독",en:"WeldScope weld RT-film AI review"},r:{ko:"모델 개발 · UI/UX 설계·개발",en:"Model development · UI/UX design & build"},m:"mAP@50 0.205 → 0.614",
-     p:{ko:"검사자가 강한 빛에 필름을 비춰 작은 결함을 눈으로 찾고 있었습니다.",en:"Inspectors searched films for tiny defects by eye under bright light."},
-     s:{ko:"① 모델 개발: RF-DETR 기반 결함 검출 모델을 만들고, 용접부 크롭·타일 분할과 전처리 4종 비교로 gray+CLAHE 기준을 정했습니다. ② UI/UX 설계·개발: 필름 업로드 → AI 검출 → 검사자 검토 → 보고서 발행 흐름을 설계하고 Next.js·FastAPI로 구현했습니다.",en:"(1) Model development: built an RF-DETR defect detector, using weld cropping, tiling and a comparison of four preprocessing pipelines to settle on gray+CLAHE. (2) UI/UX design and build: designed the upload → AI detection → inspector review → report flow and built it with Next.js and FastAPI."},
-     o:{ko:"단일 클래스·타일 mAP@50 0.205 → 0.614. v1.0 릴리즈 후 납품 시연에서 나온 검토·보고서 흐름 문제를 수정해 전달.",en:"Single-class tile mAP@50 0.205 → 0.614. Shipped v1.0 and fixed the review-to-report issue found in the delivery demo."},tags:"Next.js · FastAPI · SQLite · RF-DETR"},
-    {y:"2023–",f:{ko:"창업·사업개발",en:"Startups & BD"},org:"dancebias",t:{ko:"dancebias 방한 관광객 K-POP 댄스 클래스",en:"dancebias K-pop classes for visitors"},r:{ko:"운영 · 마케팅",en:"Ops · Marketing"},m:{ko:"누적 매출 1,080만원",en:"₩10.8M revenue"},
-     p:{ko:"K-POP 댄스를 배우려는 해외 관광객이 믿고 예약할 곳이 마땅치 않았습니다.",en:"Visitors wanting K-pop dance lessons had few trusted places to book."},
-     s:{ko:"관광객과 댄스 강사를 연결하는 클래스를 만들어 Viator 등 예약 채널로 판매했습니다.",en:"Built classes matching visitors with instructors and sold them via channels including Viator."},
-     o:{ko:"2026년 5월 기준 누적 매출 1,080만원, 영업이익 530만원.",en:"₩10.8M revenue, ₩5.3M operating profit as of May 2026."},tags:{ko:"Viator · 신사업",en:"Viator · New venture"}},
-    {y:"2018–22",f:{ko:"운영·에듀테크",en:"Ops & edtech"},org:{ko:"인코딩플러스",en:"Incoding Plus"},t:{ko:"코딩 과목 신설과 학생관리 인트라넷",en:"Coding courses and a student intranet"},r:{ko:"코딩팀장",en:"Coding team lead"},m:{ko:"월 매출 1,200 → 2,000만원",en:"₩12M → ₩20M/mo"},
-     p:{ko:"수학·과학 학원에 프로그래밍 과목이 없었고, 학생이 늘며 수기 관리가 한계에 왔습니다.",en:"No programming track, and paper records broke as enrollment grew."},
-     s:{ko:"커리큘럼·모집·수업을 맡아 과목을 신설하고, 출석 문자·결제·숙제 채점·학부모 안내서를 자동화한 인트라넷을 기획·구축했습니다.",en:"Built curriculum, recruited and taught; planned and built an intranet automating attendance SMS, billing, grading and parent reports."},
-     o:{ko:"신설 3개월 만에 월평균 매출 1,200만원 → 2,000만원.",en:"Monthly revenue ₩12M → ₩20M within three months."},tags:{ko:"커리큘럼 · 자동화",en:"Curriculum · Automation"}},
-    {y:"2022–25",f:{ko:"창업·사업개발",en:"Startups & BD"},org:{ko:"에프와이디",en:"FYD"},t:{ko:"에프와이디 창업과 서비스 기획",en:"Founding FYD and planning products"},r:{ko:"대표",en:"Founder"},m:{ko:"상담 12곳 → 계약 4건",en:"12 meetings → 4 contracts"},
-     p:{ko:"아이디어는 있지만 개발 조직이 없는 고객과 기관을 상대했습니다.",en:"Clients and agencies had ideas but no dev team."},
-     s:{ko:"크몽·키워드 광고로 고객을 모으고, 크픽(인터뷰 10명·설문 30건), 시니어 일자리 플랫폼 골라, 청소년 학습 관리 서비스를 기획했습니다.",en:"Found clients via Kmong and search ads; planned Crpick (10 interviews, 30 surveys), Golla senior jobs, and a youth learning-care service."},
-     o:{ko:"8개월간 12곳 상담, 4건 계약. 예비창업패키지 최우수 수료.",en:"12 meetings, 4 contracts in 8 months; Pre-Startup Package top honors."},tags:{ko:"영업 · 사업계획",en:"Sales · Business plans"}},
-    {y:"2025–26",f:{ko:"로보틱스",en:"Robotics"},org:{ko:"두산로보틱스 ROKEY",en:"Doosan Robotics ROKEY"},t:{ko:"로봇 통합 프로젝트 3종",en:"Three robot integration projects"},r:{ko:"PM · 팀장 · 통합",en:"PM · Lead · Integration"},m:{ko:"ROKEY 5기 1위 수료",en:"1st in ROKEY cohort 5"},
-     p:{ko:"로봇 제어·비전·웹을 이어 붙이면 열 번 중 한두 번 멈췄습니다.",en:"Combined, robot control, vision and web stalled once or twice in ten runs."},
-     s:{ko:"협동로봇 M0609 스마트 약국, TurtleBot4 자동 입·출차, Isaac Sim 마블링 분류 공정에서 PM으로 모듈을 하나의 서비스로 묶었습니다.",en:"As PM, tied modules into one service on an M0609 smart pharmacy, TurtleBot4 valet parking and an Isaac Sim sorting line."},
-     o:{ko:"실패 영상으로 원인을 분류해 고친 뒤 10회 연속 무오류. ROKEY 5기 1위 수료.",en:"After sorting failures from video, ten clean runs in a row. Finished 1st in ROKEY cohort 5."},tags:"ROS2 · YOLO · Isaac Sim"}
-  ],
-  cv:[
-    {y:"2026 —",t:{ko:"인코딩플러스 사업개발 팀장",en:"Business Development Team Lead, Incoding Plus"}},
-    {y:"2026.06–09",t:{ko:"(주)하이드로파 매니저",en:"Manager, Hydropa Inc."}},
-    {y:"2025–26",t:{ko:"두산로보틱스 ROKEY 5기 · 1위 수료",en:"Doosan Robotics ROKEY cohort 5 · finished 1st"}},
-    {y:"2023 —",t:{ko:"dancebias 운영",en:"Running dancebias"}},
-    {y:"2022–25",t:{ko:"에프와이디 창업·대표 · 예비창업패키지 최우수",en:"Founder, FYD · Pre-Startup Package top honors"}},
-    {y:"2019",t:{ko:"국회의원 표창장 (우수 ICT 업체상)",en:"National Assembly member commendation (Excellent ICT Company)"}},
-    {y:"2018–22",t:{ko:"인코딩플러스 코딩팀장",en:"Coding team lead, Incoding Plus"}},
-    {y:"2011",t:{ko:"특허 · 잠금장치를 구비한 자전거",en:"Patent · bicycle with a built-in lock"}}
-  ],
-  ui:{arm:{ko:"로봇팔",en:"Robot arm"},screens:{ko:"만든 화면",en:"Screens I built"},work:{ko:"작업",en:"Work"},career:{ko:"이력",en:"Career"},year:{ko:"연도",en:"Year"},title:{ko:"작업",en:"Project"},field:{ko:"분야",en:"Field"},metric:{ko:"지표",en:"Metric"},
-      problem:{ko:"문제",en:"Problem"},did:{ko:"한 일",en:"What I did"},result:{ko:"결과",en:"Result"},role:{ko:"역할",en:"Role"},open:{ko:"열기",en:"Open"},
-      phT:{ko:"스크린샷 자리",en:"Screenshot slot"},major:{ko:"기계공학 전공",en:"Major in Mechanical Engineering"},
-      cH:{ko:"함께 일하기",en:"Work with me"},cP:{ko:"서비스 기획·사업개발, 업무 시스템 구축, 교육 운영 자동화",en:"Product & BD, business systems, education ops automation"},contact:{ko:"연락처",en:"Contact"},copy:{ko:"복사",en:"Copy"},copied:{ko:"복사됨",en:"Copied"},
-      note:{ko:"교육 프로젝트는 시제품·시뮬레이션 범위이며, 수치는 표기한 조건 기준입니다.",en:"Training projects are prototypes or simulations; figures apply under the stated conditions."}}
-};
-var app=document.getElementById("app");
-var lang="ko";try{lang=localStorage.getItem("pf-lang")==="en"?"en":"ko"}catch(e){}
-function T(x){return x==null?"":typeof x==="string"?x:(x[lang]||x.ko)}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function E(x){return esc(T(x))}
-var U=C.ui,opened={0:true};
-function shot(k){var s=SHOTS[k];
-  var inner=s.src?'<img src="'+esc(s.src)+'" alt="" loading="lazy">':'<div class="ph"><b>'+E(U.phT)+'</b><code>'+esc(s.file)+'</code></div>';
-  return'<div class="browser"><div class="chrome"><i></i><i></i><i></i><span>'+esc(s.url)+'</span></div><div class="shot">'+inner+'</div></div>'}
-function armHtml(){var a=C.arm;
-  return'<h2>'+E(U.arm)+'</h2><section class="arm"><h3>'+E(a.h)+'</h3><p>'+E(a.p)+'</p><div class="ag">'+a.media.map(function(m){
-    var size=' width="'+m.w+'" height="'+m.h+'"',alt=E(m.t);
-    var el=m.v?'<video src="/robot/'+m.v+'.mp4" poster="/robot/'+m.v+'.jpg" aria-label="'+alt+'"'+size+' muted loop playsinline controls preload="none"></video>':'<img src="/robot/'+m.i+'.jpg" alt="'+alt+'"'+size+' loading="lazy">';
-    return'<figure class="'+(m.c||"")+'">'+el+'<figcaption><b>'+alt+'</b>'+(m.d?E(m.d):"")+'</figcaption></figure>'}).join("")+'</div></section>'}
-/* 화면에 보일 때만 소리 없이 재생. 움직임 줄이기 설정이면 직접 눌러야 재생 */
+/* v:영상 i:사진. 글은 [한국어, 영어] */
+var R="robot/",K="work/";
+var W=[
+{id:"incodex",k:["학원 운영 시스템 · 2026","Academy operations · 2026"],
+ t:["흩어진 학원 업무를 시스템 하나로 모아 운영비를 3분의 1로","One system for scattered academy work, at a third of the running cost"],
+ l:["출석, 수업 기록, 상담, 정산을 한곳에서 처리하는 학원 관리 시스템 InCodex입니다. 선생님이 할 일을 찾아다니지 않게 만들었습니다.","InCodex runs attendance, class records, consultations and billing in one place, so teachers no longer hunt for what to do next."],
+ c:{i:K+"lms-dashboard",r:"1400/656",a:["InCodex 처리할 일 대시보드","InCodex to-do dashboard"]},
+ meta:[["소속","For","인코딩플러스","Incoding Plus"],["맡은 일","Role","기획, 개발, 운영","Planning, development, operation"],["기간","When","2026년, 운영 중","2026, in use"]],
+ n:[["30만 → 10만원","₩300k → ₩100k","월 운영비","Monthly running cost"],["150초 → 2초","150s → 2s","출석 집계 시간","Attendance tally time"],["6명 전원","All 6","9월 중순 선생님 주간보고 제출","Teachers filing weekly reports, mid-September"]],
+ f:[{i:K+"lms-dashboard",w:1400,h:656,c:"w6",t:["미제출 과제, 안 쓴 수업 기록, 결석 후속을 한 화면에 모았습니다. 이름은 가렸습니다.","Missing homework, unwritten records and absences on one screen. Names are blurred."]}],
+ s:[["문제","Problem",["한 학생을 여러 선생님이 가르치는데 기록은 각자의 메모와 컴퓨터에 흩어져 있었습니다. 학생이 그만두거나 문제가 뒤늦게 드러나는 일이 되풀이됐습니다."],
+ ["Several teachers shared each student, but notes stayed with each teacher. Problems surfaced late, sometimes after a student had left."]],
+ ["중요하게 여긴 문제","Problems that mattered most",[["선생님마다 일하는 방식이 다르다","처음에는 모두에게 같은 폴더와 양식을 요구했고, 정한 자리에 올라온 보고가 없었습니다. 쓰는 방식은 각자에게 맡기고 제출하는 항목만 같게 바꾸자 6명 전원이 냈습니다."],
+ ["기록이 짐이 되면 오래가지 않는다","바쁜 선생님에게 보고서를 하나 더 쓰라고 할 수는 없었습니다. 평소 쓰는 일지와 수업 기록을 AI가 모아 초안을 만들고, 선생님은 고치고 확인만 하게 했습니다."],
+ ["같은 학생을 봐도 서로 모른다","선생님들이 쓴 관찰을 학생별로 모아 긍정, 부정, 일반으로 나눴습니다. 여러 선생님이 같은 변화를 느꼈는지 한 화면에서 볼 수 있습니다."],
+ ["할 일을 기억에 맡기면 빠진다","안 쓴 수업 기록, 안 낸 과제, 결석한 학생이 대시보드에 저절로 올라옵니다. 처리해야 목록에서 사라집니다."]],[["Every teacher works differently","I first required identical folders and formats, and no reports arrived where they should. Once teachers could write their own way and share only the final fields, all six filed."],
+ ["Record-keeping that adds work won't last","Busy teachers could not take on another report. AI now drafts one from the notes they already keep; they edit and confirm."],
+ ["Teachers couldn't see each other's view","Observations are gathered by student and marked positive, negative or neutral, so it is clear when several teachers notice the same change."],
+ ["Memory lets tasks slip","Unwritten records, missing homework and absences appear on the dashboard by themselves and stay until handled."]]],
+ ["업무를 모은 순서","Bringing the work together",[["공용 서버에서 먼저 시험","선생님마다 작업 공간을 만들고 주간보고부터 모았습니다. 어디까지 같아야 하고 무엇은 달라도 되는지 여기서 확인했습니다."],
+ ["할 일을 한 화면으로","시간표가 첫 화면이던 대시보드를 처리할 일 목록으로 바꿨습니다. 선생님은 자기 일만, 원장은 전체를 봅니다."],
+ ["보고와 확인을 시스템 안으로","주간보고, 확인 요청, 학생 관찰을 InCodex로 옮겨 따로 열어 볼 곳을 줄였습니다."],
+ ["선생님이 쓰던 AI를 연결","각자 쓰는 AI가 본인 권한 안에서 기록을 찾고 초안을 올릴 수 있게 했습니다. 저장은 선생님이 확인해야 됩니다."]],[["Test on a shared server","Each teacher got a workspace, starting with weekly reports. This showed what had to match and what could differ."],
+ ["Put to-dos on one screen","The dashboard used to open on a timetable. It now opens on work to handle: teachers see their own, the director sees everything."],
+ ["Move reporting inside","Weekly reports, requests and student observations moved into InCodex, leaving fewer places to check."],
+ ["Connect the AI teachers already use","Their own AI tools can look up records within their permissions and submit drafts. Nothing is saved until the teacher confirms."]],{"st":1,"f":[{"i":K+"lms-ai","w":982,"h":432,"c":"w6","t":["말로 물으면 기록을 찾아 표로 정리하는 AI 업무 도우미","The AI assistant finds records and lays them out as a table"]}]}],
+ ["한 번 입력하면 이어지는 일","Enter once, use everywhere",[["출석","학생이 학원 Wi-Fi에 로그인하면 출석으로 기록되고, 학부모에게 입실 문자가 갑니다."],
+ ["결석","결석은 처리할 일로 남습니다. 목록에서 바로 보강을 잡거나 수강료 차감을 정합니다."],
+ ["수납","반 수강료와 지난달 미납을 더해 청구서를 한꺼번에 만듭니다. 학부모가 결제 링크로 내면 수납 기록이 남습니다."],
+ ["상담과 등록","홈페이지에서 신청한 상담과 수강이 시스템으로 바로 들어옵니다. 등록하면 상담 기록이 학생 정보로 이어집니다."]],[["Attendance","Logging in to the academy Wi-Fi marks a student present and texts the parents."],
+ ["Absence","Each absence becomes a to-do. Staff book a make-up class or a fee deduction from the list."],
+ ["Billing","Invoices are created together from class fees and unpaid balances. Payments made by link are recorded automatically."],
+ ["Enquiries and enrolment","Consultation and course requests from the website arrive directly. On enrolment, the consultation notes follow the student."]],{"nt":["아래 화면은 가상 학원의 데이터로 찍었습니다.","The screens below use data from a made-up academy."],"f":[{"i":K+"lms-wifi","w":1200,"h":590,"c":"","t":["Wi-Fi 로그인으로 처리된 출석","Attendance from Wi-Fi logins"]},{"i":K+"lms-absences","w":1200,"h":579,"c":"","t":["보강을 잡을 때까지 남는 결석 목록","Absences stay listed until resolved"]},{"i":K+"lms-finance","w":1400,"h":627,"c":"w6","t":["학생별 청구액, 받은 금액, 남은 금액","Billed, paid and outstanding, by student"]}]}],
+ ["학생과 학부모 화면","For students and parents",[["답을 알려 주지 않는 풀이 훈련","학생이 풀이를 글로 쓰면 AI가 과정에 점수를 매기고 다시 볼 곳을 짚습니다. 답은 바로 알려 주지 않고 고쳐 낼 기회를 줍니다. 선생님은 AI 판단을 바꿀 수 있습니다."],
+ ["비대면 수업","선생님이 학생들의 화면과 과제 진행을 한눈에 보며 수업합니다."],
+ ["학부모 전용 화면","공지, 수업 리포트, 수강료를 휴대폰에서 확인하도록 따로 만들었습니다."]],[["Practice that doesn't give the answer","Students write out their reasoning. AI scores the process and points to what to revisit, giving them a chance to revise before the answer appears. Teachers can overrule it."],
+ ["Remote classes","Teachers see every student's screen and homework progress at a glance."],
+ ["A separate view for parents","Notices, class reports and fees, designed for the phone."]],{"f":[{"i":K+"lms-solve","w":887,"h":433,"c":"w4","t":["풀이에서 다시 볼 곳을 표시한 화면 (시험용 데이터)","Marking what to revisit in a solution (test data)"]},{"i":K+"lms-parent","w":390,"h":552,"c":"w2","t":["학부모 화면 (가상 데이터)","Parent view (sample data)"]}]}],
+ ["막혔던 것","What went wrong",["Wi-Fi 로그인은 되는데 인터넷이 열리지 않는 장애가 있었습니다. 주소 임대 시간이 접속 유지 시간보다 짧은 것이 원인이었고, 고친 뒤 로그인 26건이 모두 성공했습니다."],
+ ["Some students logged in but got no internet. Address leases expired before sessions did; after the fix, all 26 logins worked."]],
+ ["지킨 원칙","Principles",["AI는 초안만 쓰고, 저장은 사람이 확인한 뒤에만 됩니다.","학부모 연락처와 결제 정보는 외부 AI로 보내지 않습니다.","개인정보는 암호화해 저장하고, 매일 백업합니다."],
+ ["AI only drafts. Nothing is saved until a person confirms it.","Parents' contact and payment details never go to outside AI services.","Personal data is encrypted and backed up daily."]]]},
+{id:"robot-arm",k:["교육용 로봇팔 · 2026","Teaching robot arm · 2026"],
+ t:["로봇팔을 직접 설계해 물건을 집게 만들기까지","A robot arm designed from scratch, now picking up objects"],
+ l:["3D 설계, 출력, 조립, 배선, 제어까지 거친 4축 로봇팔입니다. 설계 화면과 실물 영상을 순서대로 볼 수 있습니다.","A 4-axis arm taken through 3D design, printing, assembly, wiring and control. See it go from screen to desk."],
+ c:{v:R+"real",r:"1/1",a:["실물 로봇팔이 기어를 집는 영상","The real arm picking up a gear"]},
+ meta:[["용도","For","로봇 수업용","Robotics classes"],["맡은 일","Role","설계, 조립, 제어","Design, assembly, control"],["도구","Tools","CAD, 3D 프린터, ESP32, Python","CAD, 3D printer, ESP32, Python"]],
+ n:[["94개","94 parts","3D로 먼저 맞춰 본 부품","Fitted in 3D before building"]],
+ f:[{v:R+"real",w:864,h:1080,c:"tall",t:["<b>실제 운용.</b> 기어를 집어 들어 보인 뒤 제자리에 내려놓습니다. 실제 속도.","<b>Running for real.</b> Picks up the gear, shows it, puts it back. Real time."]},{v:R+"assembly",w:1280,h:720,t:["<b>설계와 조립 순서.</b> 나사까지 3D로 맞춰 보고 순서를 정했습니다. 8배속.","<b>Design and assembly.</b> Every part down to the screws, checked in 3D. 8x speed."]},{v:R+"joints",w:1280,h:720,t:["<b>관절 움직임 확인.</b> 만들기 전에 움직이는 범위를 봤습니다.","<b>Joint check.</b> Range of motion, seen before building."]},{i:R+"photo1",w:960,h:1200,c:"w2",t:["집기 직전","Lining up"]},{i:R+"photo2",w:960,h:1200,c:"w2",t:["조립과 배선","Built and wired"]},{i:R+"photo3",w:960,h:1200,c:"w2",t:["자세 시험","Testing poses"]},{i:R+"plates",w:1280,h:720,t:["<b>3D 프린팅 준비.</b> 색과 방향별로 판을 나눴습니다.","<b>Ready to print.</b> Plates split by colour and orientation."]},{v:R+"panel",w:1280,h:900,t:["<b>조종판.</b> 글로 시키면 물건을 찾아 집는 웹 화면입니다. 영상은 가짜 팔로 돌린 연습 모드입니다.","<b>Control panel.</b> Finds and picks an object from a typed command. Shown in practice mode with a simulated arm."]}],
+ s:[["문제","Problem",["관절이 어떻게 움직이는지 실물로 보여 주며 가르칠 로봇팔이 필요했습니다."],["We needed an arm that shows students, on real hardware, how each joint moves."]],
+ ["한 일","What I did",["관절 4개와 그리퍼를 3D로 설계하고, 출력해서 조립했습니다.","모터 5개를 ESP32로 움직이고, 관절 상태를 보며 명령하는 웹 화면을 만들었습니다."],["Designed four joints and a gripper in 3D, then printed and assembled them.","Drove five motors from an ESP32 and built a web panel for joint status and commands."]],
+ ["지금","Now",["정해진 자리의 물건을 집는 데 성공했습니다. 카메라로 보고 집는 기능은 실물에서 시험하고 있습니다."],["It picks objects from a set position. Camera-guided picking is being tested on the real arm."]]]},
+{id:"weldscope",k:["용접 검사 AI · 2026","Weld inspection AI · 2026"],
+ t:["눈으로 찾던 용접 결함을 AI가 먼저 표시하게","AI marks weld defects that inspectors used to hunt for by eye"],
+ l:["용접 X선 필름에서 결함 후보를 찾아 표시하고, 검사자가 확인하고 판정하는 웹 시스템입니다. 석 달 만에 데모에서 v1.0까지 갔습니다.","A web system that marks likely defects on weld X-ray films for an inspector to review and judge. From demo to v1.0 in three months."],
+ c:{i:K+"weld-v1",r:"1396/720",a:["WeldScope v1.0 검사 화면","WeldScope v1.0 inspection screen"]},
+ meta:[["맡은 일","Role","모델 개발, 화면 설계와 개발","Model, interface design and build"],["기간","When","2026년 6~9월","June to September 2026"],["도구","Tools","RF-DETR, Next.js, FastAPI","RF-DETR, Next.js, FastAPI"]],
+ n:[["0.205 → 0.614","0.205 → 0.614","결함 유무 검출 mAP@50 (분할 이미지 기준)","Any-defect detection mAP@50 (image tiles)"],["5종 중 4종","4 of 5","정밀도, 재현율 90% 목표를 넘은 결함","Defect types past the 90% precision and recall goal"]],
+ f:[{i:K+"weld-v1",w:1396,h:720,c:"w6",t:["<b>9월, v1.0.</b> 여러 장을 한꺼번에 분석하고 하나씩 검토합니다.","<b>September, v1.0.</b> Analyse films in batches, review one by one."]}],
+ s:[["문제","Problem",["검사자는 강한 빛에 필름을 비춰 작은 결함을 눈으로 찾고 있었습니다. 학습에 쓴 필름은 가로가 약 8,000픽셀인데 결함은 보통 30픽셀 남짓이었습니다."],
+ ["Inspectors held films to a bright light and searched for tiny defects by eye. The training films were about 8,000 pixels wide; a typical defect was around 30."]],
+ ["중요하게 여긴 문제","Problems that mattered most",[["용접부 바깥까지 결함으로 잡는다","필름에는 숫자, 클립 구멍, 용접 때 튄 자국도 함께 찍힙니다. 그래서 용접선을 먼저 찾고 그 둘레만 검사하는 두 단계로 바꿨습니다. 화면에도 검사하는 구간을 선으로 표시했습니다."],
+ ["무엇 덕분에 좋아졌는지 알 수 없다","밝기와 대비를 무작위로 바꿔 학습시키면 어떤 변화가 효과를 냈는지 남지 않습니다. 바꾸는 정도를 단계로 나누고, 바꾼 이미지를 저장해 원본과 비교하는 것을 원칙으로 삼았습니다."],
+ ["평균 점수로는 놓치는 결함이 안 보인다","전체 평균이 올라도 특정 결함은 계속 놓칠 수 있습니다. 결함 종류별 점수와 학습 곡선을 실험마다 함께 보는 것을 원칙으로 삼았습니다."]],[["Marks outside the weld look like defects","Films also show numbers, clip holes and spatter. I split detection in two: find the weld seam first, then inspect only the area around it. The screen draws lines around that area."],
+ ["No way to tell what helped","Random brightness and contrast changes left no record of which one worked. The rule became to vary them in set steps and keep the altered images to compare with the originals."],
+ ["Averages hide the defects being missed","A rising average can still miss one defect type every time. The rule became to review scores per defect type, with learning curves, for every experiment."]],{"f":[{"i":K+"weld-zone","w":978,"h":176,"c":"w6","t":["두 가로선 사이가 검사 구간입니다. 구간 밖은 결함 후보에서 뺍니다.","The two lines mark the inspected area. Anything outside is left out."]}]}],
+ ["모델 학습","Training the model",[["작은 결함이 사라지지 않게","긴 필름을 통째로 줄이면 결함이 뭉개졌습니다. 용접부만 잘라 작은 조각으로 나눠 학습시키자 결함이 있는지를 찾는 점수(mAP@50)가 0.205에서 0.614로 올랐습니다."],
+ ["설정보다 데이터","결함 종류까지 가려내게 하자 조각 크기, 해상도, 학습 횟수를 바꿔도 점수가 거의 그대로였습니다. 가장 흔한 결함이 가장 드문 결함보다 약 120배 많았습니다. 설정은 그만 바꾸고 데이터를 손보기로 했습니다."],
+ ["짧은 실험으로 방향 찾기","한 번에 15분씩 26번 돌려 모델 크기와 학습 설정을 정했습니다."],
+ ["오래 학습하고, 약한 결함은 더 자주","정한 설정으로 끝까지 학습시켜 평균 정밀도를 0.763에서 0.895로 올렸습니다. 자주 놓치던 융합 불량은 3배, 슬래그는 1.5배 더 보여 줬습니다. 결함 5종 가운데 4종이 정밀도와 재현율 목표인 90%를 넘었습니다."]],[["Keep small defects visible","Shrinking a whole film blurred its defects away. Cropping to the weld and training on small tiles raised the score for finding any defect (mAP@50) from 0.205 to 0.614."],
+ ["Data, not settings","Once the model had to name the defect type, changing tile size, resolution or training length barely moved the score. The most common defect was about 120 times more frequent than the rarest, so I stopped tuning and worked on the data."],
+ ["Short runs to find direction","I ran 26 experiments of 15 minutes each to settle model size and training settings."],
+ ["Train longer, show weak types more","Full training with those settings raised average precision from 0.763 to 0.895. I then showed the often-missed types more: lack of fusion 3 times, slag 1.5 times. Four of five defect types passed the 90% goal for precision and recall."]],{"st":1,"nt":["1, 2단계와 3, 4단계는 학습 데이터가 달라 점수를 이어서 비교할 수 없습니다.","Steps 1–2 and 3–4 used different training data, so their scores are not directly comparable."]}],
+ ["화면이 바뀐 과정","How the interface evolved",[["6월, 바로 써 볼 수 있는 데모","필름을 올리면 결과가 상자로 나옵니다. 원본, 흑백, 히트맵을 오가며 볼 수 있고, 상자가 필름을 가리면 끌 수 있게 했습니다."],
+ ["7월, 계속 고칠 수 있는 구조","화면을 Next.js로 다시 만들었습니다. 문제가 생기면 돌아갈 수 있게 이전 화면을 남겨 두고 옮겼습니다. 필름 밝기 보정과 설정 화면도 이때 손봤습니다."],
+ ["9월, 여러 장을 이어서 검토하는 v1.0","한 장씩 보던 화면을 작업 순서에 맞춰 다시 배치했습니다. 왼쪽에는 필름 목록과 진행률, 가운데에는 필름, 아래에는 결함 표를 뒀습니다."]],[["June: a demo people could try","Upload a film and results appear as boxes. Viewers can switch between original, grey and heatmap, and hide the boxes when they cover the film."],
+ ["July: a base that could keep changing","I rebuilt the interface in Next.js, keeping the old one ready in case we had to go back. Film brightness correction and a settings screen came with it."],
+ ["September: v1.0 for reviewing many films","I rearranged the single-film screen around the inspection order: film list and progress on the left, the film in the centre, the defect table below."]],{"st":1,"f":[{"i":K+"weld-demo","w":1400,"h":741,"c":"w6","t":["<b>6월, 첫 데모.</b> 한 장을 올리고 결과를 확인하는 화면이었습니다.","<b>June, first demo.</b> Upload one film, check the result."]}]}],
+ ["화면에서 정한 것","Design decisions",[["AI가 얼마나 확신하는지 보여 준다","결함마다 확신도를 적고, 몇 점 이상만 볼지 검사자가 직접 조절하게 했습니다."],
+ ["AI가 못 한 것도 알린다","용접선을 찾지 못하면 필름 전체를 분석했다고 화면에 띄웁니다. 결과가 평소와 다른 이유를 검사자가 알 수 있습니다."],
+ ["마지막 판단은 사람이 한다","AI는 후보만 표시합니다. 검사자는 놓친 결함을 직접 추가할 수 있고, 아직 검토하지 않은 개수가 화면 아래에 계속 보입니다."]],[["Show how sure the AI is","Every defect carries a confidence score, and inspectors choose the cut-off themselves."],
+ ["Say when the AI falls short","If the seam is not found, the screen says the whole film was analysed instead, so an inspector knows why the result looks different."],
+ ["People decide","The AI only marks candidates. Inspectors can add defects it missed, and the number still unreviewed stays visible at the bottom."]],{"f":[{"i":K+"weld-table","w":804,"h":160,"c":"w6","t":["분석 안내, 확신도 기준 조절, 검토 여부가 한곳에 모인 결함 표","The defect table, with the analysis notice, confidence cut-off and review status together"]}]}]]},
+{id:"smart-pharmacy",k:["협동로봇 서비스 · 2025–26","Collaborative robot service · 2025–26"],
+ t:["증상을 말하면 로봇이 약을 꺼내 주는 약국","A pharmacy where you say the symptom and a robot fetches the medicine"],
+ l:["주문 화면, 약 인식, 로봇 동작을 하나로 이은 시제품입니다. 열 번 중 한두 번 멈추던 것을 열 번 연속 성공하게 고쳤습니다.","A prototype joining the order screen, medicine recognition and robot motion. It went from stalling once or twice in ten runs to ten clean runs in a row."],
+ c:{v:K+"pharm-robot",r:"1020/720",a:["협동로봇이 약을 옮기는 영상","The robot moving medicine"]},
+ meta:[["과정","Programme","두산로보틱스 ROKEY 5기, 1위 수료","Doosan Robotics ROKEY cohort 5, finished 1st"],["팀","Team","4명, 팀장","4 people, team lead"],["맡은 일","Role","프로젝트 관리, 웹 화면과 DB, 전체 코드 통합","Project management, web and database, integration"],["도구","Tools","ROS2, Doosan M0609, YOLO, Next.js","ROS2, Doosan M0609, YOLO, Next.js"]],
+ n:[["10회 연속","10 in a row","고친 뒤 시험 성공","Clean test runs after the fixes"],["1위","1st","ROKEY 5기 수료","ROKEY cohort 5"]],
+ f:[{v:K+"pharm-robot",w:1020,h:720,t:["<b>로봇 동작.</b> 약을 집어 선반에 놓습니다.","<b>Robot.</b> Picks medicine and sets it on the shelf."]},{i:K+"pharm-home",w:1100,h:560,t:["<b>주문 화면.</b> 말하기, 직접 고르기, 처방전 스캔 중에 고릅니다.","<b>Order screen.</b> Speak, pick by hand or scan a prescription."]},{i:K+"valet-map",w:1400,h:736,c:"w6",t:["<b>같은 과정의 다른 프로젝트.</b> 로봇 두 대가 차를 옮기는 주차 시스템의 관리 화면입니다. 8명 팀에서 프로젝트 관리와 입차, 웹 화면을 맡았습니다.","<b>Another project from the programme.</b> The monitor for a two-robot valet parking system. In a team of eight I handled project management, car entry and the web monitor."]}],
+ s:[["문제","Problem",["로봇, 카메라, 웹을 따로 만들 때는 되던 것이 하나로 이으면 열 번 중 한두 번 멈췄습니다."],["Robot, camera and web each worked alone, but joined together they stalled once or twice in ten runs."]],
+ ["한 일","What I did",["실패 장면을 영상으로 모아 유형을 나누고 팀과 하나씩 고쳤습니다.","한 장면으로 판단하던 약 인식을, 10장면 중 5장면 이상 보일 때만 인정하게 바꿨습니다.","약을 놓기 전에 자리가 비었는지 먼저 확인하게 했습니다."],["Filmed the failures, sorted them by type and fixed them one by one with the team.","Accepted a medicine only when it showed in at least five of ten frames, not just one.","Checked that a spot was empty before placing anything."]]]}
+];
+var B=[
+{n:["월 1,200 → 2,000만원","₩12M → ₩20M a month"],t:["코딩 과목을 새로 만들어 학원 매출을 올렸습니다","Launched coding courses that lifted academy revenue"],p:["커리큘럼, 모집, 수업을 맡아 3개월 만에 낸 결과입니다. 출석 문자, 결제, 숙제 채점을 자동화한 학생관리 시스템도 만들었습니다.","Built the curriculum, recruited and taught, with this result in three months. Also built a student system automating attendance texts, billing and grading."],o:["인코딩플러스 코딩팀장 · 2018–22","Coding team lead, Incoding Plus · 2018–22"]},
+{n:["상담 12곳 → 계약 4건","12 meetings → 4 contracts"],t:["회사를 세우고 8개월 동안 직접 영업했습니다","Founded a company and sold its work myself for eight months"],p:["예비창업패키지를 최우수로 수료했습니다. 창작자 성장 서비스 크픽과 시니어 일자리 플랫폼 골라를 기획했습니다.","Finished the Pre-Startup Package with top honors. Planned Crpick for creators and Golla for senior jobs."],o:["에프와이디 대표 · 2022–25","Founder, FYD · 2022–25"]},
+{n:["구축 후 2년 유지보수","Two years of support"],t:["골프 예약 대행사의 영업 시스템을 만들었습니다","Built the sales system for a golf booking agency"],p:["고객사의 업무 환경에 맞춰 기획하고 계약, 외주 관리, 검수, 정산을 맡았습니다. 납품 뒤에도 수정 요청의 순서를 정해 반영했습니다.","Planned it around how the client worked and ran the contract, contractors, sign-off and settlement, then handled change requests after launch."],o:["에프와이디, 케이골프 · 2022–24","FYD for K-Golf · 2022–24"]},
+{n:["2023년부터 운영","Running since 2023"],t:["외국인 관광객에게 K-POP 댄스 수업을 연결합니다","Connecting visitors to Korea with K-pop dance classes"],p:["예약 접수, 강사 연결, 마케팅, 정산을 맡고 있습니다. Viator 등 해외 예약 채널로 판매합니다.","I handle bookings, instructors, marketing and settlement, selling through channels including Viator."],o:["dancebias 공동 운영","Co-running dancebias"]}
+];
+var CV=[["2026 —","인코딩플러스 사업개발 팀장","Business Development Team Lead, Incoding Plus"],["2026.06–09","용접 검사 AI 개발, 매니저","Weld inspection AI, Manager"],["2025–26","두산로보틱스 ROKEY 5기, 1위 수료","Doosan Robotics ROKEY cohort 5, finished 1st"],["2023 —","dancebias 공동 운영","Co-running dancebias"],["2022–25","에프와이디 창업, 대표","Founder, FYD"],["2019","국회의원 표창장 (우수 ICT 업체상)","National Assembly member commendation (Excellent ICT Company)"],["2018–22","인코딩플러스 코딩팀장","Coding team lead, Incoding Plus"],["2011","특허, 잠금장치를 구비한 자전거","Patent, bicycle with a built-in lock"],["전공|Major","기계공학","Mechanical Engineering"]];
+var MAIL="archering7727@gmail.com";
+var PATHS=location.hostname.endsWith("vercel.app"),AS=PATHS?"/":"";
+var app=document.getElementById("app"),L=0;try{L=localStorage.getItem("pf-lang")==="en"?1:0}catch(e){}
+function T(x){return x[L]}
+function href(id){return PATHS?(id?"/work/"+id:"/"):(id?"#/"+id:"#/")}
+function cur(){var s=PATHS?location.pathname.replace(/^\/work\//,""):location.hash.replace(/^#\//,"");return W.findIndex(function(w){return w.id===s})}
+function media(m,ctl){var a=m.a?T(m.a):T(m.t).replace(/<[^>]+>/g,""),z=m.w?' width="'+m.w+'" height="'+m.h+'"':"";
+ return m.v?'<video src="'+AS+m.v+'.mp4" poster="'+AS+m.v+'.jpg" aria-label="'+a+'"'+z+' muted loop playsinline preload="none"'+(ctl?" controls":"")+'></video>':'<img src="'+AS+m.i+'.jpg" alt="'+a+'"'+z+(m.first?"":' loading="lazy"')+'>'}
+function top_(){return'<header class="top"><a class="name" href="'+href("")+'">'+T(["황승현","Seunghyun Hwang"])+'</a><nav><a class="o" href="'+href("")+'" data-to="work">'+T(["작업","Work"])+'</a><a class="o" href="'+href("")+'" data-to="career">'+T(["이력","Career"])+'</a><a href="mailto:'+MAIL+'">'+T(["연락하기","Contact"])+'</a><span class="lang" role="group" aria-label="Language"><button type="button" data-l="0" aria-pressed="'+(L===0)+'">KO</button><button type="button" data-l="1" aria-pressed="'+(L===1)+'">EN</button></span></nav></header>'}
+function end_(){return'<section class="end"><div><h2>'+T(["함께 일하기","Work with me"])+'</h2><p>'+T(["서비스 기획과 사업개발, 업무 시스템 구축, 교육 운영 자동화","Product and business development, business systems, education operations"])+'</p></div><div class="btns"><a class="btn" href="mailto:'+MAIL+'">'+MAIL+'</a><button class="btn" type="button" data-copy>'+T(["주소 복사","Copy address"])+'</button></div></section>'}
+function home(){return top_()+'<section class="hero"><h1>'+T(['사람이 반복하는 일을 <span class="u">돌아가는 시스템</span>으로 바꿉니다.','I turn the work people repeat into <span class="u">systems that run</span>.'])+'</h1><div><p>'+T(["사업개발과 서비스 기획을 하고, 필요한 시스템은 직접 만듭니다. 학원 운영, 고객사 업무 시스템, AI 검사, 로봇까지 끝까지 굴러가게 하는 일을 해 왔습니다.","I work in business development and product planning, and build the systems myself: academy operations, client tools, AI inspection and robots, kept running to the end."])+'</p><div class="btns"><a class="btn p" href="'+href("")+'" data-to="work">'+T(["대표 작업 보기","See selected work"])+'</a></div></div></section>'
+ +'<main><section class="work" id="work" aria-label="'+T(["대표 작업","Selected work"])+'">'+W.map(function(w,i){var c=w.c;c.first=!i;return'<a class="w" href="'+href(w.id)+'"><div class="m" style="aspect-ratio:'+c.r+'">'+media(c)+'</div><div><span class="k">'+T(w.k)+'</span><h3>'+T(w.t)+'</h3><p>'+T(w.l)+'</p><span class="go">'+T(["자세히 보기","Read more"])+' →</span></div></a>'}).join("")+'</section>'
+ +'<section class="biz"><h2>'+T(["사업에서 낸 결과","Results in business"])+'</h2>'+B.map(function(b){return'<div class="b"><strong>'+T(b.n)+'</strong><div><h3>'+T(b.t)+'</h3><p>'+T(b.p)+'</p><small>'+T(b.o)+'</small></div></div>'}).join("")+'</section>'
+ +'<section id="career"><h2>'+T(["이력","Career"])+'</h2><div class="cv">'+CV.map(function(c){return'<span>'+(c[0].split("|")[L]||c[0])+'</span><span>'+c[L+1]+'</span>'}).join("")+'</div></section></main>'+end_()}
+function figs(f){return'<div class="fs">'+f.map(function(m){return'<figure class="'+(m.c||"")+'">'+media(m,1)+'<figcaption>'+T(m.t)+'</figcaption></figure>'}).join("")+'</div>'}
+function detail(n){var w=W[n],x=W[(n+1)%W.length];return top_()+'<main class="d"><a class="back" href="'+href("")+'">← '+T(["전체 작업","All work"])+'</a><h1>'+T(w.t)+'</h1><p class="lead">'+T(w.l)+'</p><div class="n">'+w.n.map(function(m){return'<div><b>'+m[L]+'</b><span>'+m[L+2]+'</span></div>'}).join("")+'</div><dl class="meta">'+w.meta.map(function(m){return'<div><dt>'+m[L]+'</dt><dd>'+m[L+2]+'</dd></div>'}).join("")+'</dl>'+figs(w.f)
+ +w.s.map(function(s,i){var p=s[L+2],o=s[4]||{},pr=function(x){return'<h3>'+x[0]+'</h3><p>'+x[1]+'</p>'},q=o.st?'<ol class="st"><li class="pr">'+p.map(pr).join('</li><li class="pr">')+'</li></ol>':p[0].pop?'<div class="pr">'+p.map(pr).join('</div><div class="pr">')+'</div>':p.length>1?'<ul><li>'+p.join("</li><li>")+'</li></ul>':'<p>'+p[0]+'</p>';if(o.nt)q+='<p class="nt">'+T(o.nt)+'</p>';if(o.f)q+=figs(o.f);return'<section class="s"><h2>'+s[L]+'</h2><div>'+q+'</div></section>'}).join("")
+ +'<nav class="nx"><a class="btn" href="'+href("")+'">'+T(["전체 작업","All work"])+'</a><a class="btn p" href="'+href(x.id)+'">'+T(["다음 작업: ","Next: "])+T(x.k).split(" · ")[0]+' →</a></nav></main>'}
+/* 화면에 보일 때만 소리 없이 재생. 움직임 줄이기 설정이면 눌러야 재생 */
 var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 var seer=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!still&&!v.dataset.off)v.play().catch(function(){})}else if(!v.paused){v.dataset.auto=1;v.pause()}})},{threshold:.35});
-function watchVideos(){seer.disconnect();app.querySelectorAll("video").forEach(function(v){v.muted=true;v.volume=0;v.addEventListener("pause",function(){if(v.dataset.auto)delete v.dataset.auto;else v.dataset.off=1});v.addEventListener("play",function(){delete v.dataset.off});seer.observe(v)})}
-function render(){
-  document.documentElement.lang=lang;
-  var th=C.thesis[lang],h='';
-  h+='<div class="top"><span class="name">'+E(C.name)+'</span><div class="lang" role="group" aria-label="Language"><button type="button" id="l-ko" data-l="ko" aria-pressed="'+(lang==="ko")+'">KO</button><button type="button" id="l-en" data-l="en" aria-pressed="'+(lang==="en")+'">EN</button></div></div>';
-  h+='<p class="tag">'+E(C.tagline)+'</p><h1>'+esc(th[0])+'<span class="u">'+esc(th[1])+'</span>'+esc(th[2])+'</h1><p class="lede">'+E(C.lede)+'</p>';
-  h+='<div class="facts">'+C.facts.map(function(f){return'<div><b>'+E(f.v)+'</b><span>'+E(f.l)+'</span></div>'}).join("")+'</div>';
-  h+=armHtml();
-  var scr=C.screens.filter(function(x){return SHOTS[x.k].src});if(scr.length)h+='<h2>'+E(U.screens)+'</h2><div class="screens">'+scr.map(function(s){return'<figure class="screen'+(s.lead?' lead':'')+'" style="margin:0">'+shot(s.k)+'<figcaption class="cap"><b>'+E(s.t)+'</b><span>'+E(s.d)+'</span></figcaption></figure>'}).join("")+'</div>';
-  h+='<h2>'+E(U.work)+'</h2><div class="tw"><table><thead><tr><th style="padding-left:8px">'+E(U.year)+'</th><th>'+E(U.title)+'</th><th class="f">'+E(U.field)+'</th><th class="m">'+E(U.metric)+'</th></tr></thead><tbody>';
-  C.projects.forEach(function(p,i){var o=!!opened[i];
-    h+='<tr class="row" tabindex="0" data-i="'+i+'" aria-expanded="'+o+'"><td class="y">'+esc(p.y)+'</td><td class="t">'+E(p.t)+'<span class="pl" aria-hidden="true">'+(o?'−':'+')+'</span></td><td class="f">'+E(p.f)+'</td><td class="m">'+E(p.m)+'</td></tr>';
-    h+='<tr class="detail"'+(o?'':' hidden')+'><td></td><td colspan="3"><div class="d"><div><h4>'+E(U.problem)+'</h4><p>'+E(p.p)+'</p></div><div><h4>'+E(U.did)+'</h4><p>'+E(p.s)+'</p></div><div><h4>'+E(U.result)+'</h4><p>'+E(p.o)+'</p></div></div><div class="meta">'+E(p.org)+' · '+E(U.role)+': '+E(p.r)+' · '+E(p.tags)+'</div></td></tr>';
-  });
-  h+='</tbody></table></div>';
-  h+='<h2>'+E(U.career)+'</h2><div class="cv">'+C.cv.map(function(c){return'<span class="y">'+esc(c.y)+'</span><span>'+E(c.t)+'</span>'}).join("")+'<span class="y">—</span><span>'+E(U.major)+'</span></div>';
-  h+='<div class="end"><div><h3>'+E(U.cH)+'</h3><p>'+E(U.cP)+'</p></div><div class="cs">'+[["archering7727@gmail.com","mail"]].map(function(c){return'<div class="c"><a href="'+"mailto:"+c[0]+'">'+c[0]+'</a><button type="button" class="cp" data-copy="'+c[0]+'">'+E(U.copy)+'</button></div>'}).join("")+'</div></div>';
-  app.innerHTML=h;watchVideos();
-}
-function selectText(btn){var a=btn.parentNode.querySelector("a");var r=document.createRange();r.selectNodeContents(a);var sel=getSelection();sel.removeAllRanges();sel.addRange(r)}
-app.addEventListener("click",function(e){
-  var cb=e.target.closest("[data-copy]");if(cb){var v=cb.dataset.copy;var done=function(){cb.textContent=T(U.copied)};try{navigator.clipboard.writeText(v).then(done,function(){selectText(cb)})}catch(_){selectText(cb)}return}
-  var b=e.target.closest("[data-l]");if(b){lang=b.dataset.l;try{localStorage.setItem("pf-lang",lang)}catch(_){}render();return}
-  var tr=e.target.closest("tr.row");if(tr){var i=tr.dataset.i;var o=opened[i]=!opened[i];tr.setAttribute("aria-expanded",o);tr.querySelector(".pl").textContent=o?"−":"+";tr.nextElementSibling.hidden=!o}
-});
-app.addEventListener("keydown",function(e){var tr=e.target.closest("tr.row");if(tr&&(e.key==="Enter"||e.key===" ")){e.preventDefault();tr.click()}});
+function render(){var n=cur();document.documentElement.lang=L?"en":"ko";app.innerHTML=n<0?home():detail(n);
+ document.title=(n<0?"":T(W[n].k).split(" · ")[0]+" | ")+T(["황승현 포트폴리오","Seunghyun Hwang"]);
+ seer.disconnect();app.querySelectorAll("video").forEach(function(v){v.muted=true;v.volume=0;v.addEventListener("pause",function(){if(v.dataset.auto)delete v.dataset.auto;else v.dataset.off=1});v.addEventListener("play",function(){delete v.dataset.off});seer.observe(v)})}
+var want=null;
+app.addEventListener("click",function(e){var l=e.target.closest("[data-l]");if(l){L=+l.dataset.l;try{localStorage.setItem("pf-lang",L?"en":"ko")}catch(_){}render();return}
+ var c=e.target.closest("[data-copy]");if(c){var ok=function(){c.textContent=T(["복사됨","Copied"])},no=function(){var a=c.previousElementSibling,r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r)};try{navigator.clipboard.writeText(MAIL).then(ok,no)}catch(_){no()}return}
+ var t=e.target.closest("[data-to]");if(t){if(cur()<0){e.preventDefault();document.getElementById(t.dataset.to).scrollIntoView({behavior:still?"auto":"smooth"})}else if(PATHS){e.preventDefault();location.href="/#"+t.dataset.to}else want=t.dataset.to}});
+addEventListener("hashchange",function(){render();if(want){document.getElementById(want).scrollIntoView();want=null}else scrollTo(0,0)});
 render();
+if(PATHS&&cur()<0&&location.hash.length>1){var at=document.getElementById(location.hash.slice(1));if(at)at.scrollIntoView()}
 </script>
 </body></html>
