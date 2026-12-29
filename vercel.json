@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/to/:code",
+      "destination": "/index.html"
+    }
+  ]
+}
